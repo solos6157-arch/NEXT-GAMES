@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Grand Theft Auto V",
+    "description": "Jump into Grand Theft Auto V and start playing online.",
+    "category": "action",
+    "tagline": "FEATURED GAME",
+    "platform": "Play online",
+    "image": "assets/games/my-first-game.svg",
+    "symbol": "N",
+    "playUrl": "https://playgta5.com/"
+  }
+]
